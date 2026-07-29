@@ -15,7 +15,7 @@ My recent work studies how to make visual detection systems more reliable and de
 
 - **[07/26]** 🔥🔥 Google Scholar Citations exceeded <strong style="color:#e74d3c">1,000</strong>.
 - **[04/26]** 🎉🎉 Our survey paper *On-Orbit Multi-Modal Intelligent Target Detection: Research Progress and Future Directions* was accepted by *Space: Science & Technology*.
-- **[01/26]** 🎉🎉 Our paper *Fine-Grained Hashing for High Spatial Resolution Optical-SAR Remote Sensing Image Retrieval* was published in *IEEE J. Sel. Top. Appl. Earth Observ. Remote Sens.*
+- **[01/26]** 🎉🎉 Our paper *Fine-Grained Hashing for High Spatial Resolution Optical-SAR Remote Sensing Image Retrieval* was published in *IEEE J-STARS.*
 - **[12/25]** 🏆️🏆️ YOLOFusion becomes <strong style="color:#e74d3c">ESI Highly Cited Paper</strong>.
 - **[07/25]** 🔥🔥 Google Scholar Citations reached 500.
 - **[06/24]** 🔥🔥🔥 Awarded the Excellent PhD Graduate of the SAE at Tsinghua University.
