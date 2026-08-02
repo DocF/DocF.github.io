@@ -1,7 +1,7 @@
 body {
     background-color: #fff;
     padding:50px;
-    font: 16px/1.6 "Comic Sans MS", "Comic Sans", cursive, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
     color:#595959;
     font-weight:400;
   }
