@@ -283,6 +283,16 @@ p, ul, ol, table, pre, dl {
   margin:0 0 20px;
 }
 
+section ul li,
+section ol li {
+  margin-bottom: 0.45rem;
+}
+
+section ul li:last-child,
+section ol li:last-child {
+  margin-bottom: 0;
+}
+
 h1, h2, h3 {
   line-height:1.1;
 }
