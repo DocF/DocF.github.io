@@ -6,13 +6,23 @@
   <li><autocolor>Member of the Technical Committee on System Complexity, Chinese Association of Automation</autocolor></li>
 </ul>
 
-<h4 style="margin:0 10px 0;">Journal Reviewing</h4>
+<h4 style="margin:0 10px 0;">Peer Review</h4>
+
+<h5 style="margin:4px 10px 0;">Conferences</h5>
+
+<ul style="margin:0 0 8px;">
+  <li><autocolor>AAAI Conference on Artificial Intelligence</autocolor></li>
+</ul>
+
+<h5 style="margin:4px 10px 0;">Journals</h5>
 
 <ul style="margin:0 0 20px;">
-  <li><autocolor>IEEE Transactions on Image Processing</autocolor></li>
+  <li><autocolor>IEEE Transactions on Image Processing (TIP)</autocolor></li>
+  <li><autocolor>IEEE Transactions on Multimedia (TMM)</autocolor></li>
+  <li><autocolor>Pattern Recognition (PR)</autocolor></li>
   <li><autocolor>Neurocomputing</autocolor></li>
-  <li><autocolor>Pattern Recognition Letters</autocolor></li>
-  <li><autocolor>Image and Vision Computing</autocolor></li>
-  <li><autocolor>IEEE Sensors Journal</autocolor></li>
-  <li><autocolor>Journal of Visual Communication and Image Representation</autocolor></li>
+  <li><autocolor>Pattern Recognition Letters (PRL)</autocolor></li>
+  <li><autocolor>Image and Vision Computing (IVC)</autocolor></li>
+  <li><autocolor>IEEE Sensors Journal (JSEN)</autocolor></li>
+  <li><autocolor>Journal of Visual Communication and Image Representation (JVCIR)</autocolor></li>
 </ul>
