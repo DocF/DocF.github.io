@@ -17,6 +17,7 @@
 <h5 style="margin:4px 10px 0;">Journals</h5>
 
 <ul style="margin:0 0 20px;">
+  <li><autocolor>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</autocolor></li>
   <li><autocolor>IEEE Transactions on Image Processing (TIP)</autocolor></li>
   <li><autocolor>IEEE Transactions on Multimedia (TMM)</autocolor></li>
   <li><autocolor>Pattern Recognition (PR)</autocolor></li>
