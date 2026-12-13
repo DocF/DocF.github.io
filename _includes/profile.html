@@ -1,0 +1,43 @@
+<aside class="profile" aria-labelledby="name">
+  {% if site.avatar %}
+  <img class="portrait" src="{{ site.avatar | relative_url }}" alt="{{ site.title | escape }}" width="240" height="240" fetchpriority="high">
+  {% endif %}
+  <div class="identity">
+    <h1 id="name">{{ site.title_en | default: site.title | escape }}</h1>
+    <div class="credentials">
+      {% if site.title_zh %}<span lang="zh-Hans">{{ site.title_zh }}</span>{% endif %}
+      {% if site.position %}<span>{{ site.position }}</span>{% endif %}
+      {% if site.affiliation %}<a href="{{ site.affiliation_link }}" rel="noopener">{{ site.affiliation | escape }}</a>{% endif %}
+    </div>
+  </div>
+  {% if site.email %}
+  <div class="email-row">
+    <a href="mailto:{{ site.email }}">{% include icon.html name="mail" %}{{ site.email }}</a>
+    <button class="icon-button copy-email" type="button" aria-label="Copy email address" title="Copy email address" hidden>
+      {% include icon.html name="copy" %}{% include icon.html name="check" %}
+    </button>
+    <span class="copy-status" role="status"></span>
+  </div>
+  {% endif %}
+  <div class="profiles">
+    {% if site.google_scholar %}
+    <a href="{{ site.google_scholar | escape }}" target="_blank" rel="noopener" aria-label="Google Scholar" title="Google Scholar">{% include icon.html name="brand-googlescholar" %}</a>
+    {% endif %}
+    {% if site.orcid_link %}
+    <a href="{{ site.orcid_link }}" target="_blank" rel="noopener" aria-label="ORCID" title="ORCID">{% include icon.html name="brand-orcid" %}</a>
+    {% endif %}
+    {% if site.researchgate %}
+    <a href="{{ site.researchgate }}" target="_blank" rel="noopener" aria-label="ResearchGate" title="ResearchGate">{% include icon.html name="brand-researchgate" %}</a>
+    {% endif %}
+    {% if site.github_link %}
+    <a href="{{ site.github_link }}" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">{% include icon.html name="brand-github" %}</a>
+    {% endif %}
+    {% if site.linkedin %}
+    <a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">{% include icon.html name="brand-linkedin" %}</a>
+    {% endif %}
+    {% if site.twitter %}
+    <a href="{{ site.twitter }}" target="_blank" rel="noopener" aria-label="X" title="X">{% include icon.html name="brand-x" %}</a>
+    {% endif %}
+    {% if site.cv_link %}<a href="{{ site.cv_link | relative_url }}" target="_blank" rel="noopener">CV</a>{% endif %}
+  </div>
+</aside>

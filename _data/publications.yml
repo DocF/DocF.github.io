@@ -1,6 +1,7 @@
 main:
 
   - title: "On-Orbit Multi-Modal Intelligent Target Detection: Research Progress and Future Directions"
+    id: on-orbit-survey
     authors: "<strong>Fang, Q.</strong>, Liu, C., Wang, Z., Zheng, R."
     conference_short: "Space S&T"
     conference: "Space: Science & Technology, Articles in Press, 2026."
@@ -10,6 +11,7 @@ main:
     notes: "Early Accept"
 
   - title: "Fine-Grained Hashing for High Spatial Resolution Optical-SAR Remote Sensing Image Retrieval"
+    id: optical-sar-hashing
     authors: "Gu, L., <strong>Fang, Q.</strong>, Fang, Y., Yang, S., Li, W., Xi, X., Dong, G."
     conference_short: "JSTARS"
     conference: "IEEE J. Sel. Top. Appl. Earth Observ. Remote Sens., 2026."

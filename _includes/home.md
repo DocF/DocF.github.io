@@ -1,29 +1,57 @@
-## About
+<section aria-labelledby="about-title">
+  <h2 id="about-title">About</h2>
+  <div class="bio">
+    <p>I am a Research Assistant at <a href="https://www.nbu.edu.cn/">Ningbo University</a>. I received my Ph.D. from <a href="{{ site.affiliation_link }}">Tsinghua University</a>.</p>
+    <p>I study how to detect objects reliably in aerial and satellite imagery. My work combines multispectral and cross-modal data fusion with lightweight models that can run on board imaging satellites.</p>
+  </div>
+</section>
 
-I am Fang Qingyun (方青云), Ph.D., currently a Research Assistant at Ningbo University. I received my Ph.D. from Tsinghua University. My research focuses on remote sensing object detection, multispectral and cross-modality information fusion, lightweight perception models, and onboard intelligent processing for imaging satellites.
+<section id="research-interests" aria-labelledby="research-title">
+  <h2 id="research-title">Research Interests</h2>
+  <ul class="interests">
+    <li>
+      <h3>Object Detection</h3>
+      <p>Detecting objects in complex aerial and satellite imagery.</p>
+    </li>
+    <li>
+      <h3>Multispectral Fusion</h3>
+      <p>Combining visible and infrared data at the feature and decision levels.</p>
+    </li>
+    <li>
+      <h3>Onboard Intelligence</h3>
+      <p>Compressing and distilling models for satellites with limited computing power.</p>
+    </li>
+    <li>
+      <h3>Vision-Language Models</h3>
+      <p>Using vision-language models for reasoning and multispectral object detection.</p>
+    </li>
+  </ul>
+</section>
 
-My recent work studies how to make visual detection systems more reliable and deployable under remote sensing conditions, especially when combining heterogeneous sensing modalities or running perception models with limited onboard resources.
-
-## Research Interests
-
-- **Remote sensing object detection:** robust detection methods for complex aerial and satellite imagery.
-- **Multispectral and cross-modality fusion:** feature-level and decision-level fusion for visible, infrared, and multispectral sensing.
-- **Lightweight onboard intelligence:** model compression, feature distillation, and efficient perception for constrained platforms.
-- **Vision-language foundation models:** VLM-based perception and reasoning, object detection, and multispectral object detection.
-
-## News
-
-- **[2026.07]** 🔥🔥 Google Scholar Citations exceeded <strong style="color:#e74d3c">1,000</strong>.
-- **[2026.04]** 🎉🎉 Our survey paper *On-Orbit Multi-Modal Intelligent Target Detection: Research Progress and Future Directions* was accepted by *Space: Science & Technology*.
-- **[2026.01]** 🎉🎉 Our paper *Fine-Grained Hashing for High Spatial Resolution Optical-SAR Remote Sensing Image Retrieval* was published in *IEEE J-STARS.*
-- **[2025.12]** 🏆️🏆️ YOLOFusion becomes <strong style="color:#e74d3c">ESI Highly Cited Paper</strong>.
-- **[2025.07]** 🔥🔥 Google Scholar Citations reached 500.
-- **[2024.06]** 🔥🔥🔥 Awarded the Excellent PhD Graduate of the SAE at Tsinghua University.
+<section id="news" aria-labelledby="news-title">
+  <div class="section-heading">
+    <h2 id="news-title">News</h2>
+    <button type="button" class="news-toggle" aria-controls="updates" aria-expanded="false" hidden>
+      <span>Show all</span>{% include icon.html name="chevron-down" %}
+    </button>
+  </div>
+  {% assign survey = site.data.publications.main | where: "id", "on-orbit-survey" | first %}
+  {% assign hashing = site.data.publications.main | where: "id", "optical-sar-hashing" | first %}
+  <ul id="updates" class="timeline">
+    <li><time datetime="2026-07">[2026.07]</time><p>🔥🔥 Google Scholar citations exceeded <strong class="highlight">1,000</strong>.</p></li>
+    <li><time datetime="2026-04">[2026.04]</time><p>🎉🎉 Our survey paper <a href="{{ survey.pdf | escape }}"><em>{{ survey.title | escape }}</em></a> was accepted by <em>Space: Science &amp; Technology</em>.</p></li>
+    <li><time datetime="2026-01">[2026.01]</time><p>🎉🎉 Our paper <a href="{{ hashing.pdf | escape }}"><em>{{ hashing.title | escape }}</em></a> was published in <em>IEEE J-STARS</em>.</p></li>
+    <li><time datetime="2025-12">[2025.12]</time><p>🏆️🏆️ YOLOFusion became an <strong class="highlight">ESI Highly Cited Paper</strong>.</p></li>
+    <li><time datetime="2025-07">[2025.07]</time><p>🔥🔥 Google Scholar citations reached 500.</p></li>
+    <li><time datetime="2024-06">[2024.06]</time><p>🔥🔥🔥 Awarded the Excellent PhD Graduate of the SAE at Tsinghua University.</p></li>
+  </ul>
+</section>
 
 {% include publications.md %}
 
 {% include services.md %}
 
-## Contact
-
-Email: [fqy2017@gmail.com](mailto:fqy2017@gmail.com). Research profiles and public repositories are available through the academic links above.
+<section id="contact" aria-labelledby="contact-title">
+  <h2 id="contact-title">Contact</h2>
+  <a href="mailto:{{ site.email }}">{{ site.email }}{% include icon.html name="arrow-up-right" %}</a>
+</section>

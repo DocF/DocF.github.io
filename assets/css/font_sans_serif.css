@@ -1,7 +1,7 @@
 body {
     background-color: #fff;
     padding:50px;
-    font: 15px/1.6 "Trebuchet MS", Helvetica, sans-serif;
+    font: 15px/1.5 "Trebuchet MS", Helvetica, sans-serif;
     color:#595959;
     font-weight:400;
   }
@@ -9,4 +9,15 @@ body {
 header email,
 header location {
   font-family: inherit;
+}
+
+header h1,
+section h2 {
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+section h2#news {
+  font-size: 18px;
 }
