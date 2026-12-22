@@ -37,17 +37,28 @@
   </div>
   {% assign survey = site.data.publications.main | where: "id", "on-orbit-survey" | first %}
   {% assign hashing = site.data.publications.main | where: "id", "optical-sar-hashing" | first %}
+  {% assign yolofusion = site.data.publications.main | where: "id", "yolofusion" | first %}
   <ul id="updates" class="timeline">
     <li><time datetime="2026-07">[2026.07]</time><p>🔥🔥 Google Scholar citations exceeded <strong class="highlight">1,000</strong>.</p></li>
     <li><time datetime="2026-04">[2026.04]</time><p>🎉🎉 Our survey paper <a href="{{ survey.pdf | escape }}"><em>{{ survey.title | escape }}</em></a> was accepted by <em>Space: Science &amp; Technology</em>.</p></li>
     <li><time datetime="2026-01">[2026.01]</time><p>🎉🎉 Our paper <a href="{{ hashing.pdf | escape }}"><em>{{ hashing.title | escape }}</em></a> was published in <em>IEEE J-STARS</em>.</p></li>
-    <li><time datetime="2025-12">[2025.12]</time><p>🏆️🏆️ YOLOFusion became an <strong class="highlight">ESI Highly Cited Paper</strong>.</p></li>
+    <li><time datetime="2025-12">[2025.12]</time><p>🏆️🏆️ <a href="{{ yolofusion.pdf | escape }}">YOLOFusion</a> became an <strong class="highlight">ESI Highly Cited Paper</strong>.</p></li>
     <li><time datetime="2025-07">[2025.07]</time><p>🔥🔥 Google Scholar citations reached 500.</p></li>
     <li><time datetime="2024-06">[2024.06]</time><p>🔥🔥🔥 Awarded the Excellent PhD Graduate of the SAE at Tsinghua University.</p></li>
   </ul>
 </section>
 
 {% include publications.md %}
+
+<section id="honors" aria-labelledby="honors-title">
+  <h2 id="honors-title">Honors &amp; Awards</h2>
+  <ul class="timeline">
+    <li>
+      <time datetime="2025-12">[2025.12]</time>
+      <p><strong class="highlight">ESI Highly Cited Paper</strong> for <a href="{{ yolofusion.pdf | escape }}">YOLOFusion</a> (<em>{{ yolofusion.conference_short }}</em>, {{ yolofusion.year }}).</p>
+    </li>
+  </ul>
+</section>
 
 {% include services.md %}
 

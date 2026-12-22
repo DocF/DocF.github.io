@@ -36,6 +36,7 @@ main:
     cas_zone: "CAS: 地球科学 2区"
 
   - title: "Cross-Modality Attentive Feature Fusion for Object Detection in Multispectral Remote Sensing Imagery"
+    id: yolofusion
     authors: "<strong>Fang, Q.</strong>, Wang, Z."
     conference_short: "Pattern Recognition"
     conference: "Pattern Recognition, 2022."

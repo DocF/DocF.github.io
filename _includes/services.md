@@ -3,7 +3,10 @@
   <div class="activities">
     <div>
       <h3>Academic Organizations</h3>
-      <p>Member of the Technical Committee on System Complexity, Chinese Association of Automation</p>
+      <ul>
+        <li>Member of the Technical Committee on System Complexity, Chinese Association of Automation</li>
+        <li>Young Editorial Board Member, <em>Artificial Intelligence Security</em> (<span lang="zh-Hans">《智能安全》</span>)</li>
+      </ul>
     </div>
     <div>
       <h3>Peer Review</h3>
