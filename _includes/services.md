@@ -8,7 +8,10 @@
     <div>
       <h3>Peer Review</h3>
       <h4>Conferences</h4>
-      <p>AAAI Conference on Artificial Intelligence</p>
+      <ul>
+        <li>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</li>
+        <li>AAAI Conference on Artificial Intelligence (AAAI)</li>
+      </ul>
       <h4>Journals</h4>
       <ul>
         <li>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</li>
