@@ -54,6 +54,10 @@
   <h2 id="honors-title">Honors &amp; Awards</h2>
   <ul class="timeline">
     <li>
+      <time datetime="2026-12-26">[2026.12]</time>
+      <p><strong class="highlight">Outstanding Young Editorial Board Member</strong>, <em>Artificial Intelligence Security</em> (<span lang="zh-Hans">《智能安全》</span>).</p>
+    </li>
+    <li>
       <time datetime="2025-12">[2025.12]</time>
       <p><strong class="highlight">ESI Highly Cited Paper</strong> for <a href="{{ yolofusion.pdf | escape }}">YOLOFusion</a> (<em>{{ yolofusion.conference_short }}</em>, {{ yolofusion.year }}).</p>
     </li>
